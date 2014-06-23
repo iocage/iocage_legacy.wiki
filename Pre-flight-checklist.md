@@ -10,3 +10,7 @@ In this case the IP **192.168.1.254** will become the default gateway for all ja
 * Watch out for PF or IPFW! Traffic originating from jails needs to be allowed in/out!
 * If IPFW is turned on don't forget to add `firewall_enable="YES"` `firewall_type="open"` to /etc/rc.conf inside the jail to test connectivity
 * In case both PF and IPFW is enabled make sure you execute `pfctl -f /etc/pf.conf` on the host after jail is started
+* Also consider configuring the following:
+`net.link.bridge.pfil_onlyip=0`
+`net.link.bridge.pfil_bridge=0`
+`net.link.bridge.pfil_member=0`
