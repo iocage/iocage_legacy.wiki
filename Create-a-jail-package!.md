@@ -1,0 +1,1 @@
+This is a quick howto on creating a jail package.  
