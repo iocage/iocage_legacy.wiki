@@ -26,7 +26,7 @@
 * **Clones** are cloned with **ZFS**, these are fully writable copies of the source jail.
 
 **Can I limit the CPU and Memory use?**
-* Yes.
+* Yes. (refer to manual page)
 
 **Is there a way to display resource consumption?**
-* Yes
+* Yes, `iocage inuse UUID`
