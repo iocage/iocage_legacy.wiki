@@ -30,3 +30,6 @@
 
 **Is there a way to display resource consumption?**
 * Yes, `iocage inuse UUID`
+
+**Is i386 supported?**
+* it is 2014 now! All servers are 64bit capable for many years now!
