@@ -23,7 +23,10 @@
 * Yes, and thin provision them too!
 
 **What is a jail clone?**
-* Clones are cloned with **ZFS**, these are fully writable copies of the source jail.
+* **Clones** are cloned with **ZFS**, these are fully writable copies of the source jail.
 
 **Can I limit the CPU and Memory use?**
 * Yes.
+
+**Is there a way to display resource consumption?**
+* Yes
