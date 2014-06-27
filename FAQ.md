@@ -33,3 +33,9 @@
 
 **Is i386 supported?**
 * it is 2014 now! All servers are 64bit capable for many years now!
+
+**Is NAT supported for the jails?**
+* Yes. This is built into FreeBSD. Treat your server as a core router.
+
+**Will iocage work on a generic system with no ZFS pools?**
+* No. ZFS is a must, if you run a FreeBSD server you should be using ZFS for many reasons! 
