@@ -9,10 +9,10 @@ Follow these steps to get internet connectivity inside a jail:
 
 1. Enable the following sysctl's:
 
-        net.inet.ip.forwarding=1
-        net.link.bridge.pfil_onlyip=0
-        net.link.bridge.pfil_bridge=0
-        net.link.bridge.pfil_member=0
+        net.inet.ip.forwarding=1       # Enable IP forwarding between interfaces
+        net.link.bridge.pfil_onlyip=0  # Only pass IP packets when pfil is enabled
+        net.link.bridge.pfil_bridge=0  # Packet filter on the bridge interface
+        net.link.bridge.pfil_member=0  # Packet filter on the member interface
 
 2. Assign an IP to your bridge0 `ifconfig 10.1.1.254/24 up` (this will become the default GW for the jail)
 3. Add your physical interface (example em0) to bridge0 `ifconfig bridge0 addm em0 up`
