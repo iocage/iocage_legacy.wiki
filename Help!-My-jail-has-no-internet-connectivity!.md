@@ -5,7 +5,7 @@ There are two options to get internet connectivity for jails:
 
 NAT is probably the easiest method for most cases.
 
-Follow these steps to get internet connectivity inside a jail:
+Follow these steps to get internet connectivity inside a jail with NAT (handled in PF):
 
 1. Enable the following sysctl's:
 
