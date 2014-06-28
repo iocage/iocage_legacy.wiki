@@ -3,3 +3,5 @@
 * **[Resource limiting](https://github.com/pannon/iocage/wiki/Resource-limiting)**
 
 * **[Thin or Thick provision?](https://github.com/pannon/iocage/wiki/Thin-provision-or-thick-provision)**
+
+* **[NAT outgoing jail traffic with PF](https://github.com/pannon/iocage/wiki/NAT-outgoing-jail-traffic-with-PF)**
