@@ -27,7 +27,7 @@ Follow these steps to get internet connectivity inside a jail:
         nameserver 8.8.8.8
 
 6. Exit from chroot
-7. Configure NAT
+7. Configure NAT refer to [NAT-outgoing-jail-traffic-with-PF](https://github.com/pannon/iocage/wiki/NAT-outgoing-jail-traffic-with-PF)
 8. Start jail `iocage start UUID`
 9. Drop into jail `iocage console UUID`
 10. ping default gateway 10.1.1.254, you should have a reply!
