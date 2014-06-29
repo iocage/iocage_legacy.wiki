@@ -1,3 +1,5 @@
+**This is automated in version 1.3 - please refer to manual page (record,package,import)**
+
 ### What is a jail package?
 A jail package is basically a small differential image template which can be deployed on top of vanilla jails.
 The RELEASE and patch level has to match between the package and vanilla jail.
