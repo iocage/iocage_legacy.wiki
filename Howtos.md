@@ -11,3 +11,5 @@
 * **[Snapshot management](https://github.com/pannon/iocage/wiki/Snapshot-management)**
 
 * **[Dealing with clones](https://github.com/pannon/iocage/wiki/Dealing-with-clones)**
+
+* **[How to use templates](https://github.com/pannon/iocage/wiki/How-to-use-templates)**
