@@ -40,4 +40,8 @@
 
 * Unless really needed, don't change the jail's UUID based hostname in `/etc/rc.conf`. Rather add required entries to `/etc/hosts`.
 
+**Use the `chroot` sub-command**
+
+* In case you need access/modify files in a template or a jail which is in stopped state, use `iocage chroot UUID`. This way you don't need to spin up the jail or convert the template. 
+
   
