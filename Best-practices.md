@@ -30,6 +30,6 @@
 
 **Check your firewall rules**
 
-* When using IPFW inside a VNET jail put `firewall_enable="YES"` `firewall_type="open"` into `/etc/rc.conf` for start. This way you can exclude the firewall from blocking you from the start! Lock it down once you've tested everything.
+* When using IPFW inside a VNET jail put `firewall_enable="YES"` `firewall_type="open"` into `/etc/rc.conf` for start. This way you can exclude the firewall from blocking you right from the beginning! Lock it down once you've tested everything. Also check PF firewall rules on the host if you happen to mix both.
 
   
