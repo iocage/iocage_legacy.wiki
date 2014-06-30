@@ -14,4 +14,6 @@
 
 * **[How to use templates](https://github.com/pannon/iocage/wiki/How-to-use-templates)**
 
+* **[Auto boot](https://github.com/pannon/iocage/wiki/How-to-turn-on-auto-boot)**
+
 * **[Best practices](https://github.com/pannon/iocage/wiki/Best-practices)**
