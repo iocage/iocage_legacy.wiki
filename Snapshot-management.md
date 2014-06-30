@@ -10,3 +10,5 @@ To create a new snapshot run `iocage snapshot UUID` this will create a snapshot 
 To remove a snapshot use `iocage snapremove UUID@snapshotname`.
 
 To revert a jail's state to a snapshot run `iocage rollback UUID@snapshotname`.
+
+That's it!
