@@ -29,3 +29,39 @@ The host has the following relevant configuration needed to support VNET jails *
         firewall_enable="YES"
         firewall_type="open"
         iocage_enable="YES"
+
+`/etc/pf.conf`:
+
+        # MACROS --------------------------------
+        if  = "{" em0 "}"
+        int_if = "{" bridge epair vnet "}"
+
+        # TABLES --------------------------------
+        table <abusive_hosts> persist
+        table <ssh_abusers> persist
+
+        # don't filter on the loopback, VNET and bridge
+        set skip on lo
+        set skip on vnet
+        set skip on bridge
+        set skip on epair
+
+        set loginterface em0
+
+        # TRAFFIC NORMALIZATION ------------------
+        scrub on $if all fragment reassemble
+
+        # QUEUEING -------------------------------
+
+        # TRANSLATION ----------------------------
+        nat on em0 inet from ! em0 to any -> em0
+
+        # port forward http to jail (varnish)
+        rdr on $if inet proto tcp to port 80 -> 10.1.1.10 port 80
+
+        # PACKET FILTERING -----------------------
+        # setup a default deny policy
+        block log all
+        block in quick from <abusive_hosts>
+ 
+
