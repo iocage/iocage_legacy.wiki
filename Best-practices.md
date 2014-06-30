@@ -1,0 +1,31 @@
+### Some best practices to consider before administering jails with iocage.
+
+**Always tag your jails and templates!**
+
+* This will help you avoid mistakes and easily identify jails.
+
+**Set the notes property**
+
+* Set the `notes` property to something meaningful, especially for templates and jails you might disable.
+
+**Use VNET!**
+
+* VNET will give you more control and isolation. Also allows to run per jail firewalls.
+
+**Don't mix RELEASES!!!**
+
+* As best practice only run jails with the same RELEASE as the host system.
+
+**Don't overuse resource limiting!**
+
+* Unless really needed, let the OS decide how to do it best. Set limits with the "log action" before enforcing "deny". This way you can check the logs before creating any performance issues.
+
+**Try a template!**
+
+* Templates will make your life easy!
+
+**Use the `restart` command instead of `start` `stop`
+
+* The `restart` command performs a soft restart. It leaves the VNET stack alone.
+
+  
