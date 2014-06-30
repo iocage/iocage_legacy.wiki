@@ -1,4 +1,4 @@
-1. Make sure your kernel is **VIMAGE/VNET** enabled (check man page for details)
+1. If you need VNET make sure your kernel is **VIMAGE/VNET** enabled (check man page for details)
 2. Enable IP forwarding with: `sysctl net.inet.ip.forwarding=1`
 3. Add the physical interface to **bridge0** and assign an IP address, example: `ifconfig bridge0 addm em0 192.168.1.254 up`
 In this case the IP **192.168.1.254** will become the default gateway for all jails attached to **bridge0**
