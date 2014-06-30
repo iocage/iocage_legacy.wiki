@@ -5,22 +5,22 @@
 * Jail is a FreeBSD **OS virtualization** technology enabling to run multiple copies of the operating system. Some operating systems use the term **Zones** or **Containers** for OS virtualization.
 
 **What is VNET?**
-* VNET is a independent per jail virtual networking stack.
+* VNET is an independent per jail virtual networking stack.
 
-**How do I configure network interfaces in the jail?**
+**How do I configure network interfaces in a VNET jail?**
 * Exactly the same way as you would on a normal FreeBSD box.
 
 **Do I need to set my default gateway?**
-* Yes. You need to assign an IP address to the **bridge** where the jail interface is attached to. This IP becomes your default gateway for your jail.
+* Only if VNET is enabled. You need to assign an IP address to the **bridge** where the jail interface is attached to. This IP becomes your default gateway for your jail.
  
 **Can I run a firewall inside a jail?**
-* Yes, **IPFW is supported**. PF is not supported inside the jail - though you can still enable PF for the host itself. If you plan on using **IPFW** inside a jail make sure **securelevel** is set to **2** (default is 3).
+* Yes in a VNET jail. **IPFW is supported**. PF is not supported inside the jail - though you can still enable PF for the host itself. If you plan on using **IPFW** inside a jail make sure **securelevel** is set to **2** (default is 3).
 
 **Can I enable both IPFW and PF at the same time?**
 * Yes, make sure you allow traffic on both in/out for your jails.
 
 **Can I create custom jail templates?**
-* Yes, and thin provision them too!
+* Yes, and thin provision them too! Starting with version 1.3 there is also a package option for jail packaging.
 
 **What is a jail clone?**
 * **Clones** are cloned with **ZFS**, these are fully writable copies of the source jail.
@@ -32,10 +32,10 @@
 * Yes, `iocage inuse UUID`
 
 **Is i386 supported?**
-* it is 2014 now! All servers are 64bit capable for many years now!
+* it is 2014 now! All recent servers are 64bit capable for years now!
 
 **Is NAT supported for the jails?**
-* Yes. This is built into FreeBSD. Treat your server as a core router.
+* Yes. This is built into FreeBSD. Treat your server as a core router. Check Howtos section on NAT.
 
 **Will iocage work on a generic system with no ZFS pools?**
-* No. ZFS is a must, if you run a FreeBSD server you should be using ZFS for many reasons! 
+* No. ZFS is a must, if you run a FreeBSD server you should be using ZFS! 
