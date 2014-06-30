@@ -32,7 +32,7 @@ The host has the following relevant configuration needed to support VNET jails *
         firewall_type="open"
         iocage_enable="YES"
 
-`/etc/pf.conf`:
+**`/etc/pf.conf`:**
 
         # MACROS --------------------------------
         if  = "{" em0 "}"
