@@ -1,4 +1,6 @@
-You can create ZFS snapshots for your jails! iocage supports transparent ZFS snapshot management out of the box.
+You can create ZFS snapshots for your jails!
+
+iocage supports transparent ZFS snapshot management out of the box.
 Snapshots are point-in-time copies of data, a safety point to which a jail can be reverted at any time. Initially snapshots take up almost no space as only changing data is recorded.
 
 You can list snapshots anytime for a jail with `iocage snaplist UUID`.
