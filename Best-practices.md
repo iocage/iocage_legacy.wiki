@@ -24,7 +24,7 @@
 
 * Templates will make your life easy!
 
-**Use the `restart` command instead of `start` `stop`
+**Use the `restart` command instead of `start` `stop`**
 
 * The `restart` command performs a soft restart. It leaves the VNET stack alone.
 
