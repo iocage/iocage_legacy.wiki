@@ -2,7 +2,7 @@
 
 ### The host
 
-The host has the following relevant configuration needed to support VNET jails (these are snippets):
+The host has the following relevant configuration needed to support VNET jails **(these are relevant snippets only)**:
 
 **`/etc/sysctl.conf`:**
 
