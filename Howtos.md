@@ -13,3 +13,5 @@
 * **[Dealing with clones](https://github.com/pannon/iocage/wiki/Dealing-with-clones)**
 
 * **[How to use templates](https://github.com/pannon/iocage/wiki/How-to-use-templates)**
+
+* **[Best practices](https://github.com/pannon/iocage/wiki/Best-practices)**
