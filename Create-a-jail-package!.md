@@ -16,7 +16,8 @@ The resulting package can be stored on a web server with a checksum file ready t
 8. once finished, stop recording changes with `iocage record stop UUID` optionally stop jail
 9. examine `/iocage/jails/UUID/recorded`, run `find /iocage/jails/UUID/recorded -type f`
 10. remove any unnecessary files, make final customization/changes
-11. run `iocage package UUID`, this will create a package in `/iocage/packages` with a SHA256 checksum file.
+11. run `iocage package UUID`, this will create a package in `/iocage/packages` with a SHA256 checksum file
+12. optionally discard the jail now
 
 **The resulting `UUID.tar.xz` can now be deployed on top of any new vanilla jail!**
 
