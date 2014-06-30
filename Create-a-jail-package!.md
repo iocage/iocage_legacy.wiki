@@ -15,7 +15,7 @@ The resulting package can be stored on a web server with an optional MD5 checksu
 5. install nginx with `pkg install nginx`
 6. install any other software you might require
 7. customize configuration files
-8. stop recording changes with `iocage record stop UUID` optionally stop jail
+8. once finished, stop recording changes with `iocage record stop UUID` optionally stop jail
 9. examine `/iocage/jails/UUID/recorded`, run `find /iocage/jails/UUID/recorded -type f`
 10. remove any unnecessary files, make final customization/changes
 11. tar up directory `tar -cvJf $home/nginx.tar.xz -C /iocage/jails/UUID/recorded .`
