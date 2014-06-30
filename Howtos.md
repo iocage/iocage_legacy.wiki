@@ -1,3 +1,5 @@
+* **[Best practices](https://github.com/pannon/iocage/wiki/Best-practices)**
+
 * **[Create a jail package!](https://github.com/pannon/iocage/wiki/Create-a-jail-package!)**
 
 * **[Resource limiting](https://github.com/pannon/iocage/wiki/Resource-limiting)**
@@ -16,4 +18,4 @@
 
 * **[Auto boot](https://github.com/pannon/iocage/wiki/How-to-turn-on-auto-boot)**
 
-* **[Best practices](https://github.com/pannon/iocage/wiki/Best-practices)**
+* **[Destroying jails](https://github.com/pannon/iocage/wiki/Destroying-jails)**
