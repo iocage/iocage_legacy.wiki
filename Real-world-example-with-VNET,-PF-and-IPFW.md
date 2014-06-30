@@ -16,7 +16,8 @@ The host has the following relevant configuration needed to support VNET jails *
         security.jail.sysvipc_allowed=1
         # Required for smb
         security.jail.mount_allowed=1
-        # This is only for routing tables if any (do not create default routing tables for all FIB's)
+        # This is only for routing tables if any 
+        # (do not create default routing tables for all FIB's)
         net.add_addr_allfibs=0
 
 **`/etc/rc.conf`:**
