@@ -19,3 +19,12 @@ The host has the following relevant configuration needed to support VNET jails (
         # This is only for routing tables if any (do not create default routing tables for all FIB's)
         net.add_addr_allfibs=0
 
+**`/etc/rc.conf`:**
+
+        cloned_interfaces="bridge0 bridge1"
+        ifconfig_bridge0="inet 10.1.1.254 netmask 255.255.255.0 up"
+        pf_enable="YES"
+        pflog_enable="YES"
+        firewall_enable="YES"
+        firewall_type="open"
+        iocage_enable="YES"
