@@ -24,6 +24,8 @@ The host has the following relevant configuration needed to support VNET jails *
 
         cloned_interfaces="bridge0 bridge1"
         ifconfig_bridge0="inet 10.1.1.254 netmask 255.255.255.0 up"
+        ifconfig_bridge0="addm em0 up"
+
         pf_enable="YES"
         pflog_enable="YES"
         firewall_enable="YES"
