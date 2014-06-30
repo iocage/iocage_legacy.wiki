@@ -1,4 +1,4 @@
-### Some best practices to consider before administering jails with iocage.
+### Best practices to consider before administering jails with iocage.
 
 **Always tag your jails and templates!**
 
