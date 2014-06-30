@@ -38,8 +38,7 @@ The host has the following relevant configuration needed to support VNET jails *
 
         # TABLES --------------------------------
         table <abusive_hosts> persist
-        table <ssh_abusers> persist
-
+ 
         # don't filter on the loopback, VNET and bridge
         set skip on lo
         set skip on vnet
@@ -63,5 +62,42 @@ The host has the following relevant configuration needed to support VNET jails *
         # setup a default deny policy
         block log all
         block in quick from <abusive_hosts>
- 
+
+        # pass all traffic to and from the local network.
+        pass out quick on $if from any to any modulate state
+
+        # allow SSH and http/https
+        pass log on $if proto { tcp udp } from any to any port { ssh http 445 } keep state
+
+        # allow ping
+        pass in inet proto icmp all icmp-type echoreq
+
+***
+
+### The jail
+
+**`/etc/rc.conf`:**
+
+        hostname=UUID
+        cron_flags="$cron_flags -J 15"
+
+        # Configure vnet0
+        ifconfig_vnet0="10.1.1.10/24"
+
+        # Set default GW to point to bridge0 IP
+        defaultrouter="10.1.1.256"
+
+        # Disable Sendmail by default
+        sendmail_enable="NONE"
+        sendmail_submit_enable="NO"
+        sendmail_outbound_enable="NO"
+        sendmail_msp_queue_enable="NO"
+
+        # Run secure syslog
+        syslogd_flags="-c -ss"
+
+        # Set IPFW to allow all
+        firewall_enable="YES"
+        firewall_type="open"
+
 
