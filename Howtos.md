@@ -9,3 +9,5 @@
 * **[Updating jails](https://github.com/pannon/iocage/wiki/Updating-a-jail)**
 
 * **[Snapshot management](https://github.com/pannon/iocage/wiki/Snapshot-management)**
+
+* **[Dealing with clones](https://github.com/pannon/iocage/wiki/Dealing-with-clones)**
