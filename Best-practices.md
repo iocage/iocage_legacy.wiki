@@ -38,6 +38,6 @@
 
 **Don't change the hostname**
 
-* Unless really needed, don't change the UUID based hostname in `/etc/rc.conf`. Rather add entries to `/etc/hosts`.
+* Unless really needed, don't change the jail's UUID based hostname in `/etc/rc.conf`. Rather add entries to `/etc/hosts`.
 
   
