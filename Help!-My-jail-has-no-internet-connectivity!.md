@@ -1,3 +1,4 @@
+The steps below are for a VNET jail.
 There are two options to get internet connectivity for jails:
 
 * NAT
