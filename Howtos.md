@@ -7,3 +7,5 @@
 * **[NAT outgoing jail traffic with PF](https://github.com/pannon/iocage/wiki/NAT-outgoing-jail-traffic-with-PF)**
 
 * **[Updating jails](https://github.com/pannon/iocage/wiki/Updating-a-jail)**
+
+* **[Snapshot management](https://github.com/pannon/iocage/wiki/Snapshot-management)**
