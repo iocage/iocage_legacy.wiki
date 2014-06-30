@@ -36,4 +36,8 @@
 
 * Remove snapshots you don't need, especially from jails where data is changing a lot!
 
+**Don't change the hostname**
+
+* Unless really needed, don't change the UUID based hostname in `/etc/rc.conf`. Rather add entries to `/etc/hosts`.
+
   
