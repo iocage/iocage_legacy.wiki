@@ -11,4 +11,4 @@ To remove a snapshot use `iocage snapremove UUID@snapshotname`.
 
 To revert a jail's state to a snapshot run `iocage rollback UUID@snapshotname`.
 
-That's it!
+That's it - don't need to know ZFS internals!
