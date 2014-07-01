@@ -59,7 +59,7 @@
 
         Edit /etc/motd to change this login announcement.
 
-        root@a86cbf8b-0001-11e4-a88a-3c970ea3222f:~ #
+        root@a86cbf8b-0001-11e4-a88a-3c970ea3222f:~ # exit
 
 ***
 
