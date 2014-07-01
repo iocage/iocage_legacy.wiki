@@ -80,3 +80,4 @@
                 nd6 options=29<PERFORMNUD,IFDISABLED,AUTO_LINKLOCAL>
                 media: Ethernet 10Gbase-T (10Gbase-T <full-duplex>)
                 status: active
+        root@a86cbf8b-0001-11e4-a88a-3c970ea3222f:~ #
