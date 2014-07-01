@@ -89,3 +89,28 @@
         # iocage create -c tag=mysql01
         # iocage list|grep mysql
         cd8c71ff-00c0-11e4-b858-3c970ea3222f  off   down   mysql01
+
+***
+
+        # iocage df
+        UUID                                  CRT     RES    QTA    USE    AVA  
+        854643b9-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    604K   15.0G
+        8cc4f2d1-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    592K   15.0G
+        99938f02-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    592K   15.0G
+        9a6f5fee-00bf-11e4-b858-3c970ea3222f  1.00x   none   15G    220K   15.0G
+        9af21f0a-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    592K   15.0G
+        9c23895d-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    592K   15.0G
+        9d6ac4a1-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    592K   15.0G
+        9f10ed9f-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    592K   15.0G
+        a0a39f77-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    588K   15.0G
+        a243684a-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    600K   15.0G
+        a3b7b527-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    588K   15.0G
+        a5298875-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    588K   15.0G
+        a67a8139-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    588K   15.0G
+        a86cbf8b-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    628K   15.0G
+        a9b06570-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    588K   15.0G
+        ab4cd375-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    588K   15.0G
+        ae7d32ce-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    600K   15.0G
+        b00c44b0-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    596K   15.0G
+        b265e238-0001-11e4-a88a-3c970ea3222f  1.00x   none   15G    616K   15.0G
+        cd8c71ff-00c0-11e4-b858-3c970ea3222f  1.00x   none   15G    204K   15.0G
