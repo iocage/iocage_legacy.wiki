@@ -1,5 +1,7 @@
 **This is a tested real world set up with VNET jails running IPFW and the host running both PF and IPFW. IPFW was set to allow all traffic to simplify this example.**
 
+After making the following changes make sure the host can restart cleanly.
+
 ### The host
 
 The host has the following relevant configuration needed to support VNET jails **(these are relevant snippets only)**:
