@@ -1,5 +1,7 @@
 ### Welcome to the iocage wiki!
 
+### Important: for VNET to work, don't compile PF directly into the kernel! 
+
 * **[Pre-Flight-Checklist](https://github.com/pannon/iocage/wiki/Pre-flight-checklist)**
 * **[FAQ](https://github.com/pannon/iocage/wiki/FAQ)**
 * **[Howtos](https://github.com/pannon/iocage/wiki/Howtos)**
