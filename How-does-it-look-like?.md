@@ -1,3 +1,5 @@
+### Some samples below to show iocage in action.
+        
         # iocage list
         UUID                                  BOOT  STATE  TAG
         8cc4f2d1-0001-11e4-a88a-3c970ea3222f  on    up     test2
@@ -81,3 +83,9 @@
                 media: Ethernet 10Gbase-T (10Gbase-T <full-duplex>)
                 status: active
         root@a86cbf8b-0001-11e4-a88a-3c970ea3222f:~ #
+
+***
+
+        # iocage create -c tag=mysql01
+        # iocage list|grep mysql
+        cd8c71ff-00c0-11e4-b858-3c970ea3222f  off   down   mysql01
