@@ -1,6 +1,6 @@
 ### Welcome to the iocage wiki!
 
-**Important: for VNET to work, don't compile PF directly into the kernel!** 
+**Important: for VNET to work, don't compile PF directly into the kernel - use it as a module (this is the default in GENERIC kernel)!** 
 
 * **[Pre-Flight-Checklist](https://github.com/pannon/iocage/wiki/Pre-flight-checklist)**
 * **[FAQ](https://github.com/pannon/iocage/wiki/FAQ)**
