@@ -23,3 +23,5 @@
 * **[Destroying jails](https://github.com/pannon/iocage/wiki/Destroying-jails)**
 
 * **[Real world example](https://github.com/pannon/iocage/wiki/Real-world-example-with-VNET,-NAT,-PF,-IPFW-and-port-forwarding)**
+
+* **[Non VNET jail - shared IP](https://github.com/pannon/iocage/wiki/Non-VNET-jails-(shared-IP))**
