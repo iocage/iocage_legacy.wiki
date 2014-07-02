@@ -10,7 +10,7 @@ You either have a working NAT or shared IP set up which is part of your LAN.
 
 **Set the shared IP and pin it to the right interface:**
 
-`iocage set iocage set ip4_addr="em0|10.1.1.10/24"`
+`iocage set ip4_addr="em0|10.1.1.10/24"`
 
 **Start jail:**
 
@@ -22,3 +22,5 @@ You either have a working NAT or shared IP set up which is part of your LAN.
 `pkg install tmux`
 
 If your network is set up the right way pkg will fetch the package from an online repo.
+For non VNET jails you don't need to specify a default gateway.
+
