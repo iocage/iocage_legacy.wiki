@@ -107,4 +107,7 @@ The host has the following relevant configuration needed to support VNET jails *
         firewall_enable="YES"
         firewall_type="open"
 
+**`/etc/resolv.conf`**
 
+        nameserver 8.8.4.4
+        nameserver 8.8.8.8
