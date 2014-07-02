@@ -40,7 +40,7 @@ For non VNET jails you don't need to specify a default gateway.
         # Run secure syslog
         syslogd_flags="-c -ss"
 
-Consider commenting out `adjkerntz -a` in `/etc/crontab` as well.
+Comment out `adjkerntz -a` in `/etc/crontab` as well (time cannot be controlled from a jail).
 
 Also make sure SSH on the host is binding to a single IP only (snip below)!
 
