@@ -26,7 +26,7 @@ You either have a working NAT or shared IP set up which is part of your LAN.
 If your network is set up the right way pkg will fetch the package from an online repo.
 For non VNET jails you don't need to specify a default gateway.
 
-**Consider adding these entries to `/etc/rc/conf` for shared IP jails:**
+**Consider adding these entries to `/etc/rc.conf` for shared IP jails:**
 
         hostname=UUID
         cron_flags="$cron_flags -J 15"
