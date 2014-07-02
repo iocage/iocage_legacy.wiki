@@ -1,3 +1,5 @@
+Important: for VNET to work, don't compile PF directly into the kernel - use it as a module (this is the default in GENERIC kernel)!
+
 1. If you need VNET make sure your kernel is **VIMAGE/VNET** enabled (check man page for details)
 2. Enable IP forwarding with: `sysctl net.inet.ip.forwarding=1`
 3. Add the physical interface to **bridge0** and assign an IP address, example: `ifconfig bridge0 addm em0 192.168.1.254 up`
