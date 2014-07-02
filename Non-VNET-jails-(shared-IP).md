@@ -21,6 +21,27 @@ You either have a working NAT or shared IP set up which is part of your LAN.
 `iocage console UUID`
 `pkg install tmux`
 
+**Notes:**
+
 If your network is set up the right way pkg will fetch the package from an online repo.
 For non VNET jails you don't need to specify a default gateway.
 
+**Consider adding these entries to `/etc/rc/conf` for shared IP jails:**
+
+        hostname=UUID
+        cron_flags="$cron_flags -J 15"
+
+        # Disable Sendmail by default
+        sendmail_enable="NONE"
+        sendmail_submit_enable="NO"
+        sendmail_outbound_enable="NO"
+        sendmail_msp_queue_enable="NO"
+
+        # Run secure syslog
+        syslogd_flags="-c -ss"
+
+Also make sure SSH on the host is binding to a single IP only (snip below)!
+
+**`/etc/ssh/sshd_config`:**
+
+        ListenAddress YOUR-HOST-IP
