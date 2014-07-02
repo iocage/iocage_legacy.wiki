@@ -1,5 +1,7 @@
 ### Best practices to consider before administering jails with iocage.
 
+**Important: for VNET to work, don't compile PF directly into the kernel - use it as a module (this is the default in GENERIC kernel)!**
+
 **Always tag your jails and templates!**
 
 * This will help you avoid mistakes and easily identify jails.
