@@ -27,6 +27,8 @@ Follow these steps to get internet connectivity inside a jail with NAT (handled 
         nameserver 8.8.4.4
         nameserver 8.8.8.8
 
+**If you prefer non-logging DNS nameservers visit [OpenNIC](http://www.opennicproject.org/nearest-servers/)** 
+
 6. Exit from chroot
 7. Configure NAT refer to [NAT-outgoing-jail-traffic-with-PF](https://github.com/pannon/iocage/wiki/NAT-outgoing-jail-traffic-with-PF)
 8. Start jail `iocage start UUID`
