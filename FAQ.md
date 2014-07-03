@@ -38,4 +38,7 @@
 * Yes. This is built into FreeBSD. Treat your server as a core router. Check Howtos section on NAT.
 
 **Will iocage work on a generic system with no ZFS pools?**
-* No. ZFS is a must, if you run a FreeBSD server you should be using ZFS! 
+* No. ZFS is a must, if you run a FreeBSD server you should be using ZFS!
+
+**Is ZFS jailing supported?**
+* Yes, please refer to man page.
