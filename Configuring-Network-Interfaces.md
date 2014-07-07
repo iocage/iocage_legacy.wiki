@@ -16,7 +16,7 @@ For VNET jails a default route has to be specified, just like for a normal physi
 
 ### Hints
 
-To start a jail with no IP address whatsoever:
+To start a jail with no IPv4 address whatsoever:
 
 **`iocage set ip4_addr=none UUID`**
 
