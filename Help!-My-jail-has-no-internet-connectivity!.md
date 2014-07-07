@@ -17,10 +17,7 @@ Follow these steps to get internet connectivity inside a jail with NAT (handled 
 
 2. Assign an IP to your bridge0 `ifconfig 10.1.1.254/24 up` (this will become the default GW for the jail)
 3. Add your physical interface (example em0) to bridge0 `ifconfig bridge0 addm em0 up`
-4. Chroot to jail `iocage chroot UUID` and configure networking in `/etc/rc.conf`
-
-        ifconfig_vnet0="10.1.1.10/24"
-        defaultrouter="10.1.1.254"
+4. [Configure Jail Interfaces](https://github.com/pannon/iocage/wiki/Configuring-Network-Interfaces)
 
 5. Add nameservers to `/etc/resolv.conf`
 
