@@ -2,7 +2,7 @@
 
 Create an empty jail with linux specifics:
 
-**`iocage create -e tag=debian exec_start="/etc/init.d/rc " exec_stop="/etc/init.d/rc 0"`**
+**`iocage create -e tag=debian exec_start="/etc/init.d/rc 3" exec_stop="/etc/init.d/rc 0"`**
 
 Install debootstrap on the host:
 
