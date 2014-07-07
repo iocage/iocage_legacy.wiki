@@ -8,6 +8,8 @@
 
 * **[Thin or Thick provision?](https://github.com/pannon/iocage/wiki/Thin-provision-or-thick-provision)**
 
+* **[Configuring Network Interfaces](https://github.com/pannon/iocage/wiki/Configuring-Network-Interfaces)**
+
 * **[NAT outgoing jail traffic with PF](https://github.com/pannon/iocage/wiki/NAT-outgoing-jail-traffic-with-PF)**
 
 * **[Updating jails](https://github.com/pannon/iocage/wiki/Updating-a-jail)**
