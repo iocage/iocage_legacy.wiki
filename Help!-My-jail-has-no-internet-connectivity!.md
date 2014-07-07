@@ -21,8 +21,8 @@ Follow these steps to get internet connectivity inside a jail with NAT (handled 
 
 5. Add nameservers to `/etc/resolv.conf`
 
-        nameserver 8.8.4.4
-        nameserver 8.8.8.8
+        nameserver 194.132.32.32
+        nameserver 46.246.46.246
 
 **If you prefer to use non-logging DNS nameservers in your resolver visit [OpenNIC](http://www.opennicproject.org/nearest-servers/)** 
 
