@@ -23,3 +23,9 @@ Edit the jail's fstab and add these lines:
         linsys   /iocage/jails/UUID/root/sys         linsysfs  rw          0 0
         linproc  /iocage/jails/UUID/root/proc        linprocfs rw          0 0
         tmpfs    /iocage/jails/UUID/root/lib/init/rw tmpfs     rw,mode=777 0 0
+
+Start the jail and attach to it:
+
+**`iocage start UUID`**
+
+**`iocage console UUID`**
