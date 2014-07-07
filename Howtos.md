@@ -29,3 +29,5 @@
 * **[Real world example](https://github.com/pannon/iocage/wiki/Real-world-example-with-VNET,-NAT,-PF,-IPFW-and-port-forwarding)**
 
 * **[Non VNET jail - shared IP](https://github.com/pannon/iocage/wiki/Non-VNET-jails-(shared-IP))**
+
+* **[Create a Debian jail](https://github.com/pannon/iocage/wiki/Create-a-Debian-squeeze-jail-(gnu-kFreeBSD))**
