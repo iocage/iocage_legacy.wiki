@@ -2,6 +2,8 @@
 
 * **[Using UUIDs](https://github.com/pannon/iocage/wiki/Using-UUIDs)**
 
+* **[Automatic package installation](https://github.com/pannon/iocage/wiki/Automatic-package-instalation)**
+
 * **[Create a jail package!](https://github.com/pannon/iocage/wiki/Create-a-jail-package!)**
 
 * **[Resource limiting](https://github.com/pannon/iocage/wiki/Resource-limiting)**
