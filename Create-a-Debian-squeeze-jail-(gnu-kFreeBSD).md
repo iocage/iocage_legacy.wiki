@@ -14,7 +14,7 @@ Grab the mountpoint for our empty jail, append /root/ to it and run debootstrap:
 
 **`iocage get mountpoint UUID`**
 
-**`debootstrap squeeze /iocage/jails/UUID/root/`**
+**`debootstrap squeeze /iocage/jails/UUID/root/`** (you can replace squeeze with wheezy if that is what you need)
 
 Edit the jail's fstab and add these lines:
 
